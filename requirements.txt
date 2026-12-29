@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+scikit-learn
+wfdb>=4.3
+joblib
+matplotlib
+streamlit
