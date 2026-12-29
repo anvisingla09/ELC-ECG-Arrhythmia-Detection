@@ -2,7 +2,7 @@ numpy
 scipy
 pandas
 scikit-learn
-wfdb>=4.3
+wfdb[cloud]>=7.0.0
 joblib
 matplotlib
 streamlit
